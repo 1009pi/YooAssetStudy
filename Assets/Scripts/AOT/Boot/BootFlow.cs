@@ -56,21 +56,11 @@ namespace Game.AOT
                 return false;
 
             if (await RunStepAsync(BootState.DownloadingResources, "下载游戏资源",
-                report => ResourceUpdater.DownloadAsync(null, report), 0.55f, 0.95f, false) == false)
+                report => ResourceUpdater.DownloadAsync(null, report), 0.55f, 1f, false) == false)
                 return false;
-
-            // 全部成功才把当前版本标记为"可用"
-            if (UsedFallback == false)
-                ResourceUpdater.MarkVersionUsable();
-
-            Report(BootState.EnteringGame, 0.97f, "启动游戏");
-            if (HotAssemblyLoader.StartGame() == false)
-            {
-                Report(BootState.Failed, 1f, "启动游戏失败");
-                return false;
-            }
 
             Report(BootState.Completed, 1f, "完成");
+
             return true;
         }
 
@@ -160,6 +150,13 @@ namespace Game.AOT
         private static void Report(BootState state, float value, string message)
         {
             ProgressChanged?.Invoke(new BootProgress(state, value, message));
+        }
+
+        //确认游戏已启动 记录可用版本
+        public static void MarkUsableVersion()
+        {
+            if (UsedFallback == false)
+                ResourceUpdater.MarkVersionUsable();
         }
 
     }

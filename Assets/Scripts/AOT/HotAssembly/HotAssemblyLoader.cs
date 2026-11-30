@@ -20,8 +20,6 @@ namespace Game.AOT
         /// <summary>定义了入口类型的程序集</summary>
         public static Assembly EntryAssembly { get; private set; }
 
-        public static Dictionary<string, Assembly> loadedAssemblyDic = new Dictionary<string, Assembly>();
-
         public static async UniTask<bool> LoadAsync(Action<string, float> onProgress)
         {
             ResourcePackage package = YooAssetBoot.Package;
@@ -39,6 +37,7 @@ namespace Game.AOT
             if (manifestHandle.Status != EOperationStatus.Succeeded)
             {
                 Debug.LogError($"[HotAssembly] 清单加载失败 {CommonData.HotAssembliesManifestLocation}：{manifestHandle.Error}");
+                manifestHandle.Release();
                 return false;
             }
 
@@ -82,65 +81,6 @@ namespace Game.AOT
             }
 
             onProgress?.Invoke("热更程序集就绪", 1f);
-            return true;
-        }
-
-        /// <summary>
-        /// 加载程序集
-        /// </summary>
-        /// <param name="dllLocation"></param>
-        /// <returns></returns>
-        public static async UniTask<bool> LoadAssembleAsync(string dllLocation)
-        {
-            if (string.IsNullOrEmpty(dllLocation))
-            {
-                //传递的dllLocation为空
-                return false;
-            }
-            if (loadedAssemblyDic.ContainsKey(dllLocation))
-            {
-                //已加载的Assembly
-                return false;
-            }
-
-            ResourcePackage package = YooAssetBoot.Package;
-            if (package == null) return false;
-
-            var dllHandle = package.LoadAssetAsync<TextAsset>(dllLocation);
-            await dllHandle;
-            if (dllHandle.Status != EOperationStatus.Succeeded)
-            {
-                Debug.LogError($"[LoadAssemble] dllHandle 加载失败: {dllHandle.Error}");
-                return false;
-            }
-
-            byte[] dllBytes = dllHandle.GetAssetObject<TextAsset>().bytes;
-            dllHandle.Release();
-
-            if (dllBytes == null || dllBytes.Length == 0)
-            {
-                Debug.Log($"DLL内容为空：{dllLocation}");
-                return false;
-            }
-
-            Assembly assembly = FindLoadedAssembly(dllLocation);
-            if (assembly == null)
-            {
-                assembly = Assembly.Load(dllBytes);
-                Debug.Log($"从字节码加载程序集 {dllLocation}:{dllBytes.Length} bytes");
-                //加入字典中
-                loadedAssemblyDic[dllLocation] = assembly;
-            }
-            else
-            {
-                //程序集已被加载 Editor模式则已自动加载
-                //也加入字典中
-                if (!loadedAssemblyDic.ContainsKey(dllLocation))
-                {
-                    loadedAssemblyDic[dllLocation] = assembly;
-                }
-            }
-
             return true;
         }
 
@@ -234,6 +174,7 @@ namespace Game.AOT
                 if (metaHandle.Status != EOperationStatus.Succeeded)
                 {
                     Debug.LogError($"[HotAssembly] 读取元数据失败 {info.location}：{metaHandle.Error}");
+                    metaHandle.Release();
                     return false;
                 }
 
@@ -243,6 +184,14 @@ namespace Game.AOT
                 //编辑器下这个方法是个空实现（直接返回OK），真机才会真实生效
                 LoadImageErrorCode err =
                     RuntimeApi.LoadMetadataForAOTAssembly(metaBytes, HomologousImageMode.SuperSet);
+
+                //如果是重复加载则跳过 避免直接返回失败
+                if(err == LoadImageErrorCode.HOMOLOGOUS_ASSEMBLY_HAS_LOADED)
+                {
+                    Debug.Log($"[HotAssembly] 元数据已经补充过 {info.name}");
+                    continue;
+                }
+
                 if (err != LoadImageErrorCode.OK)
                 {
                     Debug.LogError($"[HotAssembly] 补充元数据失败 {info.location}: {err}");
@@ -261,12 +210,11 @@ namespace Game.AOT
                 return null;
             }
 
-            //Editor 里 Unity 已经把热更程序集编译并加载过
-            //若这里再 Assembly.Load 会出现两个同名程序集，热更类型无法转换成 AOT 侧的 IHotAssemblyEntry
+            //使用AppDomain获取已加载来进行判重
             Assembly assembly = FindLoadedAssembly(info.name);
             if (assembly != null)
             {
-                Debug.Log($"[HotAssembly] 复用Editor已加载的程序集 {info.name}");
+                Debug.Log($"[HotAssembly] 已加载的程序集 {info.name}");
                 return assembly;
             }
 
@@ -281,6 +229,7 @@ namespace Game.AOT
             if (dllHandle.Status != EOperationStatus.Succeeded)
             {
                 Debug.LogError($"[HotAssembly] 读取DLL失败 {info.location}：{dllHandle.Error}");
+                dllHandle.Release();
                 return null;
             }
 
