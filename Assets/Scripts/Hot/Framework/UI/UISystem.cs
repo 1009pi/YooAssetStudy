@@ -41,7 +41,7 @@ namespace Game.Hot.Framework
             {
                 var layerGo = new GameObject(layer.ToString());
                 var rect = layerGo.AddComponent<RectTransform>();
-                rect.SetParent(_uiRoot.transform);
+                rect.SetParent(_uiRoot);
                 rect.anchorMin = Vector2.zero;
                 rect.anchorMax = Vector2.one;
                 rect.offsetMin = Vector2.zero;

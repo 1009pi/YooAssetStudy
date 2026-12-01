@@ -2,6 +2,7 @@ using Cysharp.Threading.Tasks;
 using Game.AOT;
 using UnityEngine;
 using YooAsset;
+using Game.Hot.Framework;
 
 namespace Game.Hot.GameEntry
 {
@@ -15,42 +16,22 @@ namespace Game.Hot.GameEntry
 
         private const string PrefabLocation = "MainPanel";
 
-        private AssetHandle _handle;
+        private const string lobbySceneLocation = "Assets/HotResources/Level_Lobby/Level_Lobby.unity";
 
         public void OnStart()
         {
             Debug.Log($"[HotUpdate] 启动，VersionTag = {VersionTag}");
-            LoadMainPanel().Forget();
+
+            FrameworkDriver.Init();
+
+            LoadMenuScene().Forget();
         }
 
-        private async UniTaskVoid LoadMainPanel()
+        private async UniTaskVoid LoadMenuScene()
         {
-            var package = YooAssetBoot.Package;
-
-            if (package.IsLocationValid(PrefabLocation) == false)
-            {
-                Debug.LogError($"[HotUpdate] 地址不存在：{PrefabLocation}");
-                return;
-            }
-
-            _handle = package.LoadAssetAsync<GameObject>(PrefabLocation);
-            await _handle;
-            if (_handle.Status != EOperationStatus.Succeeded)
-            {
-                Debug.LogError($"[HotUpdate] 加载失败：{_handle.Error}");
-                return;
-            }
-
-            var instantiateOp = _handle.InstantiateAsync();
-            await instantiateOp;
-            if (instantiateOp.Status != EOperationStatus.Succeeded)
-            {
-                Debug.LogError($"[HotUpdate] 实例化失败：{instantiateOp.Error}");
-                return;
-            }
-
-            Object.DontDestroyOnLoad(instantiateOp.Result);
-            Debug.Log($"[HotUpdate] {PrefabLocation} 加载成功");
+            await UniTask.Delay(3000);
+            bool loadSuccess = await ResSystem.LoadSceneAsync(lobbySceneLocation, UnityEngine.SceneManagement.LoadSceneMode.Single);
         }
+
     }
 }
