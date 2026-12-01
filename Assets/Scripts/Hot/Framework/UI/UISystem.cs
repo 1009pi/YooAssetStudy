@@ -1,12 +1,10 @@
 using Cysharp.Threading.Tasks;
 using Game.AOT;
-using JetBrains.Annotations;
 using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using YooAsset;
-using static UnityEngine.Rendering.VirtualTexturing.Debugging;
 
 namespace Game.Hot.Framework
 {
