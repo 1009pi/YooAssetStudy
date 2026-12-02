@@ -203,9 +203,20 @@ namespace Game.Hot.Framework
             _pools.Add(location, pool);
 
             var handle = package.LoadAssetAsync<GameObject>(location);
+            pool.handle = handle;
             await handle;
 
-            if(handle.Status != EOperationStatus.Succeeded)
+            // 加载途中被 ClearPool 或 Shutdown 释放
+            if (!handle.IsValid)
+            {
+                // 只有当字典里存的依然是当前这个废弃 pool 时才移除，避免误删期间新建的同名池
+                if (_pools.TryGetValue(location, out var currentPool) && currentPool == pool)
+                {
+                    _pools.Remove(location);
+                }
+                return null;
+            }
+            if (handle.Status != EOperationStatus.Succeeded)
             {
                 Debug.LogError($"[GameObjectPoolSystem] 加载预制体失败: {location}, Error: {handle.Error}");
                 handle.Release();

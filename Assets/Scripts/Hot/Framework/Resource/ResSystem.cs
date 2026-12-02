@@ -107,7 +107,7 @@ namespace Game.Hot.Framework
         {
             if(Package == null)
             {
-                Debug.LogError("[ResSsytem] YooAssetBoot.Package 尚未初始化");
+                Debug.LogError("[ResSystem] YooAssetBoot.Package 尚未初始化");
                 return false;
             }
 
@@ -143,6 +143,7 @@ namespace Game.Hot.Framework
             }
 
             Debug.LogError($"[ResSystem] 加载场景失败: {location}, Error: {handle.Error}");
+            handle.Release();
             return false;
         }
 

@@ -1,7 +1,7 @@
 {
     "FileVersion": 1,
     "PackageName": "MainPackage",
-    "PackageVersion": "2026-11-25-1078",
+    "PackageVersion": "2026-12-01-1022",
     "Entries": [
         {
             "BundleGuid": "0e7fb56a739ff3971c86f2278790d616",
@@ -20,12 +20,12 @@
             "FileName": "494618bef3ac21b578593c5121a6baf2.bundle"
         },
         {
-            "BundleGuid": "5009336c242777b088cd5a9ce45832ed",
-            "FileName": "5009336c242777b088cd5a9ce45832ed.bundle"
+            "BundleGuid": "4ff4ae97eb15f6b619aef67b98e96afb",
+            "FileName": "4ff4ae97eb15f6b619aef67b98e96afb.bundle"
         },
         {
-            "BundleGuid": "7c5448e1a9883cce5332e43c366c874e",
-            "FileName": "7c5448e1a9883cce5332e43c366c874e.bundle"
+            "BundleGuid": "54ed116793c31f075f6175fbfc140e1d",
+            "FileName": "54ed116793c31f075f6175fbfc140e1d.bundle"
         },
         {
             "BundleGuid": "852ba640aa66418b5aaaf2b0ebd3361d",
@@ -42,6 +42,10 @@
         {
             "BundleGuid": "b6d1c7561a40299822dd66cd2eb01d77",
             "FileName": "b6d1c7561a40299822dd66cd2eb01d77.bundle"
+        },
+        {
+            "BundleGuid": "d57fbb031e4e1c16e4ab9d37bfcc2e4c",
+            "FileName": "d57fbb031e4e1c16e4ab9d37bfcc2e4c.bundle"
         },
         {
             "BundleGuid": "e59d825f89cb7775a2f71eb8a0de6b45",

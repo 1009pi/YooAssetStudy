@@ -73,12 +73,12 @@ namespace Game.Hot.Framework
             return null;
         }
 
-        public static void Update(float deltaTame)
+        public static void Update(float deltaTime)
         {
             if (!_isInitialized) return;
             for(int i = 0; i < _moduleList.Count; i++)
             {
-                _moduleList[i].OnUpdate(deltaTame);
+                _moduleList[i].OnUpdate(deltaTime);
             }
         }
 

@@ -13,6 +13,7 @@ namespace Game.Hot.Framework
     public class AssetGroup
     {
         private readonly List<AssetHandle> _handles = new List<AssetHandle>();
+        private int _generation; //添加计数 防止加载途中被执行ReleaseAll
 
         public async UniTask<T> LoadAssetAsync<T>(string location) where T : UnityEngine.Object
         {
@@ -23,8 +24,15 @@ namespace Game.Hot.Framework
                 return null;
             }
 
+            int generation = _generation;
             var handle = package.LoadAssetAsync<T>(location);
             await handle;
+
+            if(generation != _generation)
+            {
+                handle.Release();
+                return null;
+            }
 
             if(handle.Status == EOperationStatus.Succeeded)
             {
@@ -44,6 +52,7 @@ namespace Game.Hot.Framework
                 _handles[i]?.Release();
             }
             _handles.Clear();
+            _generation++;
         }
     }
 }

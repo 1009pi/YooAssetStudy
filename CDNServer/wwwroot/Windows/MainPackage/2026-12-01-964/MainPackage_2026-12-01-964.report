@@ -1,0 +1,605 @@
+{
+    "Summary": {
+        "YooVersion": "3.0.7",
+        "UnityVersion": "6000.3.23f1",
+        "BuildDate": "2026/12/1 16:04:53",
+        "BuildSeconds": 10,
+        "BuildTarget": 19,
+        "BuildPipeline": "ScriptableBuildPipeline",
+        "BuildBundleType": 2,
+        "BuildPackageName": "MainPackage",
+        "BuildPackageVersion": "2026-12-01-964",
+        "BuildPackageNote": "2026/12/1 16:04:42",
+        "UniqueBundleName": false,
+        "EnableAddressable": true,
+        "SupportExtensionless": true,
+        "LocationToLower": false,
+        "IncludeAssetGuid": false,
+        "AutoCollectShaders": true,
+        "IgnoreRuleName": "YooAsset.Editor.NormalIgnoreRule",
+        "ClearBuildCacheFiles": false,
+        "UseAssetDependencyDB": true,
+        "EnableSharePackRule": true,
+        "SingleReferencedPackAlone": true,
+        "EncryptionServicesClassName": "YooAsset.Editor.EncryptionNone",
+        "ManifestProcessServicesClassName": "YooAsset.Editor.ManifestEncryptorNone",
+        "ManifestRestoreServicesClassName": "YooAsset.Editor.ManifestDecryptorNone",
+        "FileNameStyle": 0,
+        "CompressOption": 2,
+        "DisableWriteTypeTree": false,
+        "IgnoreTypeTreeChanges": false,
+        "ReplaceAssetPathWithAddress": false,
+        "WriteLinkXML": true,
+        "CacheServerHost": "",
+        "CacheServerPort": 0,
+        "BuiltinShadersBundleName": "unityshaders.bundle",
+        "MonoScriptsBundleName": "",
+        "AssetFileTotalCount": 25,
+        "MainAssetTotalCount": 19,
+        "AllBundleTotalCount": 11,
+        "AllBundleTotalSize": 4604888,
+        "EncryptedBundleTotalCount": 0,
+        "EncryptedBundleTotalSize": 0
+    },
+    "AssetInfos": [
+        {
+            "Address": "Game.Hot.Framework.dll",
+            "AssetPath": "Assets/HotAssemblies/Game.Hot.Framework.dll.bytes",
+            "AssetGuid": "8c9682c7e34dc3f49a0560f2400ce3fe",
+            "AssetTags": [
+                "assemblies"
+            ],
+            "MainBundleName": "assets_hotassemblies.bundle",
+            "MainBundleSize": 1414173,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Game.Hot.GameEntry.dll",
+            "AssetPath": "Assets/HotAssemblies/Game.Hot.GameEntry.dll.bytes",
+            "AssetGuid": "5359910b87ad85f46b9a7d7efeb33f33",
+            "AssetTags": [
+                "assemblies"
+            ],
+            "MainBundleName": "assets_hotassemblies.bundle",
+            "MainBundleSize": 1414173,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Game.Hot.GameMain.dll",
+            "AssetPath": "Assets/HotAssemblies/Game.Hot.GameMain.dll.bytes",
+            "AssetGuid": "11f5ea005018be1499f8c1455a870ad2",
+            "AssetTags": [
+                "assemblies"
+            ],
+            "MainBundleName": "assets_hotassemblies.bundle",
+            "MainBundleSize": 1414173,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "hotupdate_manifest",
+            "AssetPath": "Assets/HotAssemblies/hotupdate_manifest.json",
+            "AssetGuid": "03e63422f1ae4bf468305d9bfe719543",
+            "AssetTags": [
+                "assemblies"
+            ],
+            "MainBundleName": "assets_hotassemblies.bundle",
+            "MainBundleSize": 1414173,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "mscorlib.dll",
+            "AssetPath": "Assets/HotAssemblies/mscorlib.dll.bytes",
+            "AssetGuid": "a46b8e9cc5b2aa94eb55fda9540dbaf7",
+            "AssetTags": [
+                "assemblies"
+            ],
+            "MainBundleName": "assets_hotassemblies.bundle",
+            "MainBundleSize": 1414173,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "System.Core.dll",
+            "AssetPath": "Assets/HotAssemblies/System.Core.dll.bytes",
+            "AssetGuid": "8d23807939c183e4c837b117066625ab",
+            "AssetTags": [
+                "assemblies"
+            ],
+            "MainBundleName": "assets_hotassemblies.bundle",
+            "MainBundleSize": 1414173,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "System.dll",
+            "AssetPath": "Assets/HotAssemblies/System.dll.bytes",
+            "AssetGuid": "631029c6e57864d46af1c2857f77a2d1",
+            "AssetTags": [
+                "assemblies"
+            ],
+            "MainBundleName": "assets_hotassemblies.bundle",
+            "MainBundleSize": 1414173,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "UniTask.dll",
+            "AssetPath": "Assets/HotAssemblies/UniTask.dll.bytes",
+            "AssetGuid": "456a6617a2add4042874462db93a7758",
+            "AssetTags": [
+                "assemblies"
+            ],
+            "MainBundleName": "assets_hotassemblies.bundle",
+            "MainBundleSize": 1414173,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "YooAsset.dll",
+            "AssetPath": "Assets/HotAssemblies/YooAsset.dll.bytes",
+            "AssetGuid": "516cfacdbb66bc042afd897c663ffea0",
+            "AssetTags": [
+                "assemblies"
+            ],
+            "MainBundleName": "assets_hotassemblies.bundle",
+            "MainBundleSize": 1414173,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "test_config",
+            "AssetPath": "Assets/HotResources/Configs/test_config.json",
+            "AssetGuid": "f780c3c204e7e5f4f99698fdcc8ec4e4",
+            "AssetTags": [
+                "config"
+            ],
+            "MainBundleName": "assets_hotresources_configs.bundle",
+            "MainBundleSize": 1229,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Screenshot 2026-11-10 215325",
+            "AssetPath": "Assets/HotResources/Global/Common/Screenshot 2026-11-10 215325.png",
+            "AssetGuid": "c4c02424c2608c94ea61f8ff85895226",
+            "AssetTags": [
+                "global"
+            ],
+            "MainBundleName": "assets_hotresources_global_common.bundle",
+            "MainBundleSize": 1389515,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Screenshot 2026-11-10 215910",
+            "AssetPath": "Assets/HotResources/Global/Common/Screenshot 2026-11-10 215910.png",
+            "AssetGuid": "0ff40f7f946f3fe419474dad9046e171",
+            "AssetTags": [
+                "global"
+            ],
+            "MainBundleName": "assets_hotresources_global_common.bundle",
+            "MainBundleSize": 1389515,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Screenshot 2026-11-15 214514",
+            "AssetPath": "Assets/HotResources/Global/Common/Screenshot 2026-11-15 214514.png",
+            "AssetGuid": "ea2a5d81e7a39294d844c77d612aaa70",
+            "AssetTags": [
+                "global"
+            ],
+            "MainBundleName": "assets_hotresources_global_common.bundle",
+            "MainBundleSize": 1389515,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "TestImage",
+            "AssetPath": "Assets/HotResources/Global/Common/TestImage.png",
+            "AssetGuid": "bdc0cc226a1c09f43a3a723b19168ec6",
+            "AssetTags": [
+                "global"
+            ],
+            "MainBundleName": "assets_hotresources_global_common.bundle",
+            "MainBundleSize": 1389515,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "MainPanel",
+            "AssetPath": "Assets/HotResources/Global/UI/MainPanel.prefab",
+            "AssetGuid": "bc5474ef12f1e5c4c892584f96b7b720",
+            "AssetTags": [
+                "global"
+            ],
+            "MainBundleName": "assets_hotresources_global_ui.bundle",
+            "MainBundleSize": 6662,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf",
+                    "AssetGUID": "e3265ab4bf004d28a9537516768c1c75"
+                },
+                {
+                    "AssetPath": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset",
+                    "AssetGUID": "2e498d1c8094910479dc3e1b768306a4"
+                },
+                {
+                    "AssetPath": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+                    "AssetGUID": "8f586378b4e144a9851e7b34d9b748ee"
+                },
+                {
+                    "AssetPath": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+                    "AssetGUID": "fe393ace9b354375a9cb14cdbbc28be4"
+                }
+            ],
+            "DependBundles": [
+                "share_assets_textmesh_pro_fonts.bundle",
+                "share_assets_textmesh_pro_resources_fonts_&_materials.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "Level_Lobby",
+            "AssetPath": "Assets/HotResources/Level_Lobby/Level_Lobby.unity",
+            "AssetGuid": "1e214c5112a7f064dab0d34bc0e97a85",
+            "AssetTags": [
+                "level_lobby"
+            ],
+            "MainBundleName": "assets_hotresources_level_lobby.bundle",
+            "MainBundleSize": 7552,
+            "DependAssets": [],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "DefaultPrefab",
+            "AssetPath": "Assets/HotResources/Level_Lobby/Prefabs/DefaultPrefab.prefab",
+            "AssetGuid": "4122ee890ca542a43a1eccc24149119e",
+            "AssetTags": [
+                "level_lobby"
+            ],
+            "MainBundleName": "assets_hotresources_level_lobby_prefabs.bundle",
+            "MainBundleSize": 3433,
+            "DependAssets": [
+                {
+                    "AssetPath": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat",
+                    "AssetGUID": "31321ba15b8f8eb4c954353edc038b1d"
+                },
+                {
+                    "AssetPath": "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader",
+                    "AssetGUID": "933532a4fcc9baf4fa0491de14d08ed7"
+                }
+            ],
+            "DependBundles": [
+                "share_packages_com_unity_render-pipelines_universal_runtime_materials.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "photomode_13112026_004315",
+            "AssetPath": "Assets/HotResources/Level_Lobby/RawAssets/photomode_13112026_004315.png",
+            "AssetGuid": "e87cb2a9c4e01e6428fa2440dca44c7a",
+            "AssetTags": [
+                "level_lobby"
+            ],
+            "MainBundleName": "assets_hotresources_level_lobby_rawassets.bundle",
+            "MainBundleSize": 960770,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Screenshot 2026-10-18 122339",
+            "AssetPath": "Assets/HotResources/Level_Lobby/RawAssets/Screenshot 2026-10-18 122339.png",
+            "AssetGuid": "12cfa456817bacc418039bccb08b30f4",
+            "AssetTags": [
+                "level_lobby"
+            ],
+            "MainBundleName": "assets_hotresources_level_lobby_rawassets.bundle",
+            "MainBundleSize": 960770,
+            "DependAssets": [],
+            "DependBundles": []
+        }
+    ],
+    "BundleInfos": [
+        {
+            "BundleName": "assets_hotassemblies.bundle",
+            "FileName": "5009336c242777b088cd5a9ce45832ed.bundle",
+            "FileHash": "5009336c242777b088cd5a9ce45832ed",
+            "FileCrc": 1043358281,
+            "FileSize": 1414173,
+            "Encrypted": false,
+            "Tags": [
+                "assemblies"
+            ],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/HotAssemblies/Game.Hot.Framework.dll.bytes",
+                    "AssetGUID": "8c9682c7e34dc3f49a0560f2400ce3fe"
+                },
+                {
+                    "AssetPath": "Assets/HotAssemblies/Game.Hot.GameEntry.dll.bytes",
+                    "AssetGUID": "5359910b87ad85f46b9a7d7efeb33f33"
+                },
+                {
+                    "AssetPath": "Assets/HotAssemblies/Game.Hot.GameMain.dll.bytes",
+                    "AssetGUID": "11f5ea005018be1499f8c1455a870ad2"
+                },
+                {
+                    "AssetPath": "Assets/HotAssemblies/hotupdate_manifest.json",
+                    "AssetGUID": "03e63422f1ae4bf468305d9bfe719543"
+                },
+                {
+                    "AssetPath": "Assets/HotAssemblies/mscorlib.dll.bytes",
+                    "AssetGUID": "a46b8e9cc5b2aa94eb55fda9540dbaf7"
+                },
+                {
+                    "AssetPath": "Assets/HotAssemblies/System.Core.dll.bytes",
+                    "AssetGUID": "8d23807939c183e4c837b117066625ab"
+                },
+                {
+                    "AssetPath": "Assets/HotAssemblies/System.dll.bytes",
+                    "AssetGUID": "631029c6e57864d46af1c2857f77a2d1"
+                },
+                {
+                    "AssetPath": "Assets/HotAssemblies/UniTask.dll.bytes",
+                    "AssetGUID": "456a6617a2add4042874462db93a7758"
+                },
+                {
+                    "AssetPath": "Assets/HotAssemblies/YooAsset.dll.bytes",
+                    "AssetGUID": "516cfacdbb66bc042afd897c663ffea0"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_hotresources_configs.bundle",
+            "FileName": "852ba640aa66418b5aaaf2b0ebd3361d.bundle",
+            "FileHash": "852ba640aa66418b5aaaf2b0ebd3361d",
+            "FileCrc": 1483822559,
+            "FileSize": 1229,
+            "Encrypted": false,
+            "Tags": [
+                "config"
+            ],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/HotResources/Configs/test_config.json",
+                    "AssetGUID": "f780c3c204e7e5f4f99698fdcc8ec4e4"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_hotresources_global_common.bundle",
+            "FileName": "2b9a091dd15cd2a646e158ba7b346fd2.bundle",
+            "FileHash": "2b9a091dd15cd2a646e158ba7b346fd2",
+            "FileCrc": 3005938838,
+            "FileSize": 1389515,
+            "Encrypted": false,
+            "Tags": [
+                "global"
+            ],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/HotResources/Global/Common/Screenshot 2026-11-10 215325.png",
+                    "AssetGUID": "c4c02424c2608c94ea61f8ff85895226"
+                },
+                {
+                    "AssetPath": "Assets/HotResources/Global/Common/Screenshot 2026-11-10 215910.png",
+                    "AssetGUID": "0ff40f7f946f3fe419474dad9046e171"
+                },
+                {
+                    "AssetPath": "Assets/HotResources/Global/Common/Screenshot 2026-11-15 214514.png",
+                    "AssetGUID": "ea2a5d81e7a39294d844c77d612aaa70"
+                },
+                {
+                    "AssetPath": "Assets/HotResources/Global/Common/TestImage.png",
+                    "AssetGUID": "bdc0cc226a1c09f43a3a723b19168ec6"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_hotresources_global_ui.bundle",
+            "FileName": "ae4d8bb80f90dd86f249ae508706b9bc.bundle",
+            "FileHash": "ae4d8bb80f90dd86f249ae508706b9bc",
+            "FileCrc": 4073377688,
+            "FileSize": 6662,
+            "Encrypted": false,
+            "Tags": [
+                "global"
+            ],
+            "DependBundles": [
+                "share_assets_textmesh_pro_fonts.bundle",
+                "share_assets_textmesh_pro_resources_fonts_&_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/HotResources/Global/UI/MainPanel.prefab",
+                    "AssetGUID": "bc5474ef12f1e5c4c892584f96b7b720"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_hotresources_level_lobby.bundle",
+            "FileName": "7c5448e1a9883cce5332e43c366c874e.bundle",
+            "FileHash": "7c5448e1a9883cce5332e43c366c874e",
+            "FileCrc": 2361581514,
+            "FileSize": 7552,
+            "Encrypted": false,
+            "Tags": [
+                "level_lobby"
+            ],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/HotResources/Level_Lobby/Level_Lobby.unity",
+                    "AssetGUID": "1e214c5112a7f064dab0d34bc0e97a85"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_hotresources_level_lobby_prefabs.bundle",
+            "FileName": "e59d825f89cb7775a2f71eb8a0de6b45.bundle",
+            "FileHash": "e59d825f89cb7775a2f71eb8a0de6b45",
+            "FileCrc": 2332565463,
+            "FileSize": 3433,
+            "Encrypted": false,
+            "Tags": [
+                "level_lobby"
+            ],
+            "DependBundles": [
+                "share_packages_com_unity_render-pipelines_universal_runtime_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/HotResources/Level_Lobby/Prefabs/DefaultPrefab.prefab",
+                    "AssetGUID": "4122ee890ca542a43a1eccc24149119e"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_hotresources_level_lobby_rawassets.bundle",
+            "FileName": "494618bef3ac21b578593c5121a6baf2.bundle",
+            "FileHash": "494618bef3ac21b578593c5121a6baf2",
+            "FileCrc": 2607546550,
+            "FileSize": 960770,
+            "Encrypted": false,
+            "Tags": [
+                "level_lobby"
+            ],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/HotResources/Level_Lobby/RawAssets/photomode_13112026_004315.png",
+                    "AssetGUID": "e87cb2a9c4e01e6428fa2440dca44c7a"
+                },
+                {
+                    "AssetPath": "Assets/HotResources/Level_Lobby/RawAssets/Screenshot 2026-10-18 122339.png",
+                    "AssetGUID": "12cfa456817bacc418039bccb08b30f4"
+                }
+            ]
+        },
+        {
+            "BundleName": "share_assets_textmesh_pro_fonts.bundle",
+            "FileName": "b6d1c7561a40299822dd66cd2eb01d77.bundle",
+            "FileHash": "b6d1c7561a40299822dd66cd2eb01d77",
+            "FileCrc": 3370366590,
+            "FileSize": 227200,
+            "Encrypted": false,
+            "Tags": [
+                "global"
+            ],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_hotresources_global_ui.bundle",
+                "share_assets_textmesh_pro_resources_fonts_&_materials.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf",
+                    "AssetGUID": "e3265ab4bf004d28a9537516768c1c75"
+                }
+            ]
+        },
+        {
+            "BundleName": "share_assets_textmesh_pro_resources_fonts_&_materials.bundle",
+            "FileName": "af93d1d3f71d5a2017d4bd4c09e1cf35.bundle",
+            "FileHash": "af93d1d3f71d5a2017d4bd4c09e1cf35",
+            "FileCrc": 3629580873,
+            "FileSize": 374106,
+            "Encrypted": false,
+            "Tags": [
+                "global"
+            ],
+            "DependBundles": [
+                "share_assets_textmesh_pro_fonts.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_hotresources_global_ui.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset",
+                    "AssetGUID": "2e498d1c8094910479dc3e1b768306a4"
+                },
+                {
+                    "AssetPath": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+                    "AssetGUID": "8f586378b4e144a9851e7b34d9b748ee"
+                }
+            ]
+        },
+        {
+            "BundleName": "share_packages_com_unity_render-pipelines_universal_runtime_materials.bundle",
+            "FileName": "251ed33dfdb737ef197a5f71dffa6b78.bundle",
+            "FileHash": "251ed33dfdb737ef197a5f71dffa6b78",
+            "FileCrc": 2299843478,
+            "FileSize": 3061,
+            "Encrypted": false,
+            "Tags": [
+                "level_lobby"
+            ],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_hotresources_level_lobby_prefabs.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat",
+                    "AssetGUID": "31321ba15b8f8eb4c954353edc038b1d"
+                }
+            ]
+        },
+        {
+            "BundleName": "unityshaders.bundle",
+            "FileName": "0e7fb56a739ff3971c86f2278790d616.bundle",
+            "FileHash": "0e7fb56a739ff3971c86f2278790d616",
+            "FileCrc": 3775626483,
+            "FileSize": 217187,
+            "Encrypted": false,
+            "Tags": [
+                "global",
+                "level_lobby"
+            ],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_hotresources_global_ui.bundle",
+                "assets_hotresources_level_lobby.bundle",
+                "assets_hotresources_level_lobby_prefabs.bundle",
+                "share_assets_textmesh_pro_resources_fonts_&_materials.bundle",
+                "share_packages_com_unity_render-pipelines_universal_runtime_materials.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+                    "AssetGUID": "fe393ace9b354375a9cb14cdbbc28be4"
+                },
+                {
+                    "AssetPath": "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader",
+                    "AssetGUID": "933532a4fcc9baf4fa0491de14d08ed7"
+                }
+            ]
+        }
+    ],
+    "IndependentAssets": []
+}

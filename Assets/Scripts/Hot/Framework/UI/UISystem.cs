@@ -23,7 +23,6 @@ namespace Game.Hot.Framework
         {
             var rootObj = new GameObject("[HotfixUIRoot]");
             UnityEngine.Object.DontDestroyOnLoad(rootObj);
-            _uiRoot = rootObj.transform;
 
             var rootCanvas = rootObj.AddComponent<Canvas>();
             rootCanvas.renderMode = RenderMode.ScreenSpaceOverlay;
@@ -39,7 +38,7 @@ namespace Game.Hot.Framework
             {
                 var layerGo = new GameObject(layer.ToString());
                 var rect = layerGo.AddComponent<RectTransform>();
-                rect.SetParent(_uiRoot);
+                rect.SetParent(rootObj.transform);
                 rect.anchorMin = Vector2.zero;
                 rect.anchorMax = Vector2.one;
                 rect.offsetMin = Vector2.zero;
@@ -52,6 +51,8 @@ namespace Game.Hot.Framework
 
                 _layerRoots[layer] = rect;
             }
+            //放在最后赋值 防止rootObj添加Canvas组件时导致transform引用失效
+            _uiRoot = rootObj.transform;
         }
 
         /// <summary>
@@ -130,9 +131,9 @@ namespace Game.Hot.Framework
         /// <summary>
         /// 获取已打开的UI
         /// </summary>
-        public static T GetOpenedView<T>(string assetLcoation) where T : UIViewBase
+        public static T GetOpenedView<T>(string assetLocation) where T : UIViewBase
         {
-            if(_cacheViews.TryGetValue(assetLcoation, out var view) && view.gameObject.activeSelf)
+            if(_cacheViews.TryGetValue(assetLocation, out var view) && view.gameObject.activeSelf)
             {
                 return view as T;
             }
